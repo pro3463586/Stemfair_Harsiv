@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Streetlight Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>SMART STREETLIGHT SYSTEM</h1>
+    <p>Science Fair Project</p>
+
+    <div class="streetlight">
+        <div class="lamp" id="lamp"></div>
+        <div class="pole"></div>
+    </div>
+
+    <h2 id="status">Streetlight is OFF</h2>
+
+    <div class="panel">
+        <h2>Choose Light Condition</h2>
+
+        <button onclick="runTrial('Bright')">Bright</button>
+        <button onclick="runTrial('Dim')">Dim</button>
+        <button onclick="runTrial('Dark')">Dark</button>
+
+        <p id="condition">Waiting for experiment...</p>
+        <p id="trial">Trial: 0 / 15</p>
+    </div>
+
+    <div class="panel">
+        <h2>Experiment Results</h2>
+        <p>Normal Streetlight Energy: <span id="normal">0</span></p>
+        <p>Smart Streetlight Energy: <span id="smart">0</span></p>
+        <p>Energy Saved: <span id="saved">0</span></p>
+        <p>Energy Saved Percentage: <span id="percentage">0</span>%</p>
+    </div>
+
+    <div class="panel">
+        <h2>Trial Records</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Trial</th>
+                    <th>Condition</th>
+                    <th>Normal Light</th>
+                    <th>Smart Light</th>
+                </tr>
+            </thead>
+            <tbody id="results"></tbody>
+        </table>
+    </div>
+
+    <button onclick="resetExperiment()">Reset Experiment</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
